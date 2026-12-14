@@ -45,6 +45,6 @@ Values are group averages.
 The silhouette score is 0.24, so the groups overlap. k = 2 gives a higher score (0.33); we kept k = 3 to describe three levels.
 
 ## How to run
-1. Open `Caso3_grupo2.ipynb` in Google Colab.
+1. Open `calidadDelAire.ipynb` in Google Colab.
 2. Download the dataset from UCI and upload `AirQualityUCI.csv`.
 3. Select **Runtime → Run all**.
